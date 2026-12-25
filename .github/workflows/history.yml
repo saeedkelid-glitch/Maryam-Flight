@@ -1,5 +1,9 @@
 name: Aircraft daily history
 on:
+  push:
+    paths:
+      - 'scripts/history.py'
+      - '.github/workflows/history.yml'
   workflow_dispatch:
   schedule:
     - cron: '35 10 * * *'
