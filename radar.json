@@ -1,1 +1,1 @@
-{"updated": "2026-12-26T14:41:48.137714+00:00", "sources": [{"name": "adsb.fi", "ok": true, "ac": []}, {"name": "adsb.lol", "ok": true, "ac": []}], "last_seen": null, "last_ground": null}
+{"updated": "2026-12-26T15:13:52.864367+00:00", "sources": [{"name": "adsb.fi", "ok": true, "ac": []}, {"name": "adsb.lol", "ok": false, "error": "429 Client Error: Too Many Requests for url: https://api.adsb.lol/v2/reg/EP-TBJ"}], "last_seen": null, "last_ground": null}
